@@ -1,0 +1,21 @@
+/* .banner {
+  background-size: cover;
+  background-position: center;
+  padding: 200px 0;
+} */
+
+.container {
+  padding: 150px 0;
+  color: white;
+  border: 50px;
+  width: 900px;
+  margin-left: auto;
+}
+
+.container h2 {
+  color: black;
+}
+
+.text-center {
+  text-align: center;
+}
